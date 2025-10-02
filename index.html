@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Notaciones — Funcional</title>
+  <link rel="stylesheet" href="public/css/main.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Notaciones</h1>
+      <p>Convierte una expresión infija a notación prefija y postfija, además de evaluar la expresión.</p>
+
+      <input id="expresion" placeholder="Ej: 2*(2/4) o A-B*(2+9)" />
+      <button id="convertir">Calcular</button>
+
+      <pre id="infija">N.I = </pre>
+      <pre id="prefija">N.P (prefija) = </pre>
+      <pre id="postfija">N.P (postfija) = </pre>
+      <div id="res">Resultado: </div>
+      <small id="time"></small>
+    </div>
+  </div>
+
+  <script src="src/main.js"></script>
+  
+</body>
+</html>
